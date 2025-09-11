@@ -13,7 +13,7 @@ import React from 'react'
 {
     id:2,
     name:"Master of Computer Application",
-    college:"Lucknow public college professional studies",
+    college:"NIT",
     year:"2027",
     description:"Coming soon",
     duration:"2027-2029x",
